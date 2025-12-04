@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>How It Works - EventFlow AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2b6cee",
+              "background-light": "#f6f6f8",
+              "background-dark": "#111722",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#232f48] px-4 sm:px-10 py-3 sticky top-0 bg-background-dark/80 backdrop-blur-sm z-50">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">EventFlow AI</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<nav class="flex items-center gap-9">
+<a class="text-white text-sm font-medium leading-normal" href="#">Features</a>
+<a class="text-white text-sm font-medium leading-normal" href="#">How It Works</a>
+<a class="text-white text-sm font-medium leading-normal" href="#">Pricing</a>
+<a class="text-white text-sm font-medium leading-normal" href="#">Contact</a>
+</nav>
+<div class="flex gap-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Get Started Free</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#232f48] text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Log In</span>
+</button>
+</div>
+</div>
+<button class="md:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<main class="flex flex-col items-center px-4 sm:px-10 md:px-20 lg:px-40 py-10 md:py-20">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1 gap-16 md:gap-24">
+<!-- Hero Section -->
+<section class="@container">
+<div class="flex flex-col-reverse gap-6 px-4 py-10 @[480px]:gap-8 @[864px]:flex-row @[864px]:items-center">
+<div class="flex flex-col gap-6 text-center @[864px]:text-left @[864px]:flex-1">
+<div class="flex flex-col gap-2">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                        Effortless Event Management, Powered by AI
+                                    </h1>
+<h2 class="text-white/80 text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">
+                                        Discover how EventFlow AI automates tedious tasks, provides actionable insights, and helps you create unforgettable experiences from start to finish.
+                                    </h2>
+</div>
+<button class="flex self-center @[864px]:self-start min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em]">
+<span class="truncate">Get Started Free</span>
+</button>
+</div>
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg @[480px]:h-auto @[864px]:w-2/5" data-alt="Abstract visualization of AI data streams in blue and purple tones" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD2FbpbXuB7Udu8HVGARais2NTuSPrnfSzmyOf4XMRBVjOQ1M-tse0Vd1SUSspxJFm7b94I3EDTIaetCKaS85vj6OywM_9U4mBF4eelnC3vr_h07ftK9-JziibIue0zF6EW2NYigYuSmtdF5m4c1WlsbDReKqVvq3zezcTzzgEduRHs3SLLn2_cjTvua5Jsy7NUtVNk2HWPb9LXMndEBG2KahBaCRlP6tytuqyB6yVlJf4LLjD3AtdSfSqGFjlNz7N7RIAOUE-1FA");'></div>
+</div>
+</section>
+<!-- Timeline/How it works Section -->
+<section class="flex flex-col gap-6 items-center">
+<h2 class="text-white text-3xl font-bold leading-tight tracking-[-0.03em] text-center">Your Event, Simplified in 4 Steps</h2>
+<p class="text-white/80 text-base font-normal leading-normal max-w-2xl text-center">Follow our streamlined process to take your event from concept to reality with the power of artificial intelligence.</p>
+<div class="grid grid-cols-[40px_1fr] gap-x-2 px-4 mt-8 w-full max-w-xl">
+<div class="flex flex-col items-center gap-1 pt-3">
+<div class="text-primary bg-primary/20 rounded-full p-2 flex items-center justify-center"><span class="material-symbols-outlined">edit_document</span></div>
+<div class="w-[1.5px] bg-[#324467] h-2 grow"></div>
+</div>
+<div class="flex flex-1 flex-col pb-8 pt-3">
+<p class="text-white text-base font-medium leading-normal">1. Define Your Event</p>
+<p class="text-[#92a4c9] text-base font-normal leading-normal">Provide your event goals, budget, and key details to get started. The more information you give our AI, the better the plan it will create.</p>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-[1.5px] bg-[#324467] h-2"></div>
+<div class="text-primary bg-primary/20 rounded-full p-2 flex items-center justify-center"><span class="material-symbols-outlined">model_training</span></div>
+<div class="w-[1.5px] bg-[#324467] h-2 grow"></div>
+</div>
+<div class="flex flex-1 flex-col pb-8 pt-3">
+<p class="text-white text-base font-medium leading-normal">2. AI Crafts the Plan</p>
+<p class="text-[#92a4c9] text-base font-normal leading-normal">Our AI analyzes your data to generate optimal schedules, vendor lists, and budgets. It considers thousands of data points for maximum efficiency.</p>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-[1.5px] bg-[#324467] h-2"></div>
+<div class="text-primary bg-primary/20 rounded-full p-2 flex items-center justify-center"><span class="material-symbols-outlined">task_alt</span></div>
+<div class="w-[1.5px] bg-[#324467] h-2 grow"></div>
+</div>
+<div class="flex flex-1 flex-col pb-8 pt-3">
+<p class="text-white text-base font-medium leading-normal">3. Execute with Confidence</p>
+<p class="text-[#92a4c9] text-base font-normal leading-normal">Utilize our platform's tools for seamless, real-time management and communication. Track progress and collaborate with your team all in one place.</p>
+</div>
+<div class="flex flex-col items-center gap-1 pb-3">
+<div class="w-[1.5px] bg-[#324467] h-2"></div>
+<div class="text-primary bg-primary/20 rounded-full p-2 flex items-center justify-center"><span class="material-symbols-outlined">analytics</span></div>
+</div>
+<div class="flex flex-1 flex-col pt-3">
+<p class="text-white text-base font-medium leading-normal">4. Measure Success</p>
+<p class="text-[#92a4c9] text-base font-normal leading-normal">Receive comprehensive post-event analytics to understand your ROI and improve future events. Make data-driven decisions for your next success.</p>
+</div>
+</div>
+</section>
+<!-- FeatureSection -->
+<section class="flex flex-col gap-10 px-4 py-10 @container">
+<div class="flex flex-col gap-4 text-center items-center">
+<h2 class="text-white tracking-light text-[32px] font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] max-w-[720px]">
+                                The Magic of AI: Under the Hood
+                            </h2>
+<p class="text-white/80 text-base font-normal leading-normal max-w-[720px]">
+                                Our platform leverages cutting-edge technology to simplify event planning. Here are the core benefits that power EventFlow AI.
+                            </p>
+</div>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-4 p-0">
+<div class="flex flex-1 gap-3 rounded-lg border border-[#324467] bg-[#192233] p-4 flex-col">
+<div class="text-primary"><span class="material-symbols-outlined text-3xl">schedule</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-base font-bold leading-tight">Saves Time</h3>
+<p class="text-[#92a4c9] text-sm font-normal leading-normal">Automate repetitive tasks and focus on what matters most: creating an amazing experience for your attendees.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-[#324467] bg-[#192233] p-4 flex-col">
+<div class="text-primary"><span class="material-symbols-outlined text-3xl">savings</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-base font-bold leading-tight">Reduces Costs</h3>
+<p class="text-[#92a4c9] text-sm font-normal leading-normal">Optimize your budget with intelligent vendor and resource suggestions based on real-time market data.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-[#324467] bg-[#192233] p-4 flex-col">
+<div class="text-primary"><span class="material-symbols-outlined text-3xl">insights</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-base font-bold leading-tight">Increases Engagement</h3>
+<p class="text-[#92a4c9] text-sm font-normal leading-normal">Create more impactful experiences with data-driven insights on attendee preferences and behavior.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonial Section -->
+<section class="p-4">
+<div class="flex flex-col md:flex-row items-stretch justify-between gap-8 rounded-lg border border-[#324467] bg-[#192233] p-8">
+<div class="flex flex-col gap-4 flex-[2_2_0px] justify-center">
+<p class="text-primary text-sm font-bold leading-normal tracking-widest uppercase">TESTIMONIAL</p>
+<p class="text-white text-xl font-medium leading-tight">
+                                    "EventFlow AI transformed how we run our annual conference. The predictive analytics and automated scheduling are a game-changer."
+                                </p>
+<p class="text-[#92a4c9] text-sm font-normal leading-normal">Alex Johnson, Director of Marketing at Innovate Corp</p>
+</div>
+<div class="w-full h-48 md:h-auto bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex-1 max-w-xs mx-auto" data-alt="Professional headshot of Alex Johnson" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCtfWhqWTrS_b1uIuF9JHCuzoXiV2InsyXWiyWp0jfDhGesro0kVuvjKE1eNwv8QR7PJhY7AjFiEATxJPlIaYfdsLoBBJzjejBuHbWx3jMV0gMURJo2B80vzIxuSjYGYrcOs6ojzfaiENb-mhBs_Wj1IMB8HEtF-HNux_tB51LZFDnENeW5WWIGOkIhEMYIGraRinGXUDefrO_3t9L2Dk9uiLIV30eNspGBkKRlp1Y-26s1ywWXr1wKowIXpyo3QMpdt6UOW2URJw')"></div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="w-full max-w-3xl mx-auto py-10">
+<div class="flex flex-col items-center gap-4 text-center">
+<h2 class="text-white text-3xl font-bold leading-tight tracking-[-0.03em]">Frequently Asked Questions</h2>
+<p class="text-white/80 text-base font-normal leading-normal">Have questions? We've got answers. If you can't find what you're looking for, feel free to contact us.</p>
+</div>
+<div class="mt-8 flex flex-col gap-4">
+<details class="group rounded-lg bg-[#192233] p-4 cursor-pointer">
+<summary class="flex items-center justify-between font-medium text-white list-none">
+                                    What kind of events can I manage with EventFlow AI?
+                                    <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-2 text-[#92a4c9]">EventFlow AI is designed for a wide range of events, including corporate conferences, trade shows, music festivals, weddings, and virtual summits. Our AI models can be tailored to the specific needs of your event type.</p>
+</details>
+<details class="group rounded-lg bg-[#192233] p-4 cursor-pointer">
+<summary class="flex items-center justify-between font-medium text-white list-none">
+                                    How secure is my event and attendee data?
+                                    <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-2 text-[#92a4c9]">Data security is our top priority. We use end-to-end encryption, comply with GDPR and CCPA standards, and our infrastructure is hosted on secure, certified cloud providers. Your data is yours, and we're committed to protecting it.</p>
+</details>
+<details class="group rounded-lg bg-[#192233] p-4 cursor-pointer">
+<summary class="flex items-center justify-between font-medium text-white list-none">
+                                    What integrations are available?
+                                    <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-2 text-[#92a4c9]">EventFlow AI integrates with popular tools you already use, including CRMs like Salesforce, marketing platforms like HubSpot, and payment gateways like Stripe. We are continuously expanding our library of integrations.</p>
+</details>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="w-full text-center bg-[#192233] rounded-lg p-8 md:p-12 flex flex-col items-center gap-6">
+<h2 class="text-white text-3xl font-bold leading-tight tracking-[-0.03em] max-w-xl">Ready to Revolutionize Your Events?</h2>
+<p class="text-white/80 text-base font-normal leading-normal max-w-xl">Join hundreds of event planners who are saving time, reducing costs, and creating unforgettable experiences with EventFlow AI.</p>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Get Started for Free</span>
+</button>
+</section>
+</div>
+</main>
+</div>
+</div>
+</body></html>

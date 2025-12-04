@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pricing Page - EventFlow AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2b6cee",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+              "card-light": "#ffffff",
+              "card-dark": "#192233",
+              "secondary-light": "#eef2ff",
+              "secondary-dark": "#232f48",
+              "text-primary-light": "#1f2937",
+              "text-primary-dark": "#ffffff",
+              "text-secondary-light": "#6b7280",
+              "text-secondary-dark": "#92a4c9",
+              "border-light": "#e5e7eb",
+              "border-dark": "#324467"
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 20
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full max-w-[1100px] flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-2 sm:px-6 py-4">
+<div class="flex items-center gap-4 text-text-primary-light dark:text-text-primary-dark">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em]">EventFlow AI</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-text-primary-light dark:text-text-primary-dark text-sm font-medium leading-normal" href="#">Features</a>
+<a class="text-primary text-sm font-bold leading-normal" href="#">Pricing</a>
+</div>
+<div class="flex gap-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-secondary-light dark:bg-secondary-dark text-text-primary-light dark:text-text-primary-dark text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Login</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Sign Up</span>
+</button>
+</div>
+</div>
+<div class="md:hidden">
+<button class="text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="flex flex-col items-center py-10 sm:py-16">
+<div class="flex flex-col items-center text-center gap-6 max-w-2xl mx-auto">
+<div class="flex min-w-72 flex-col gap-3">
+<p class="text-text-primary-light dark:text-text-primary-dark text-4xl sm:text-5xl font-black leading-tight tracking-[-0.033em]">Find the Perfect Plan for Your Events</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-base sm:text-lg font-normal leading-normal">Power your events with AI. Cancel anytime.</p>
+</div>
+</div>
+<div class="flex justify-center px-4 py-8 w-full max-w-sm">
+<div class="flex h-10 w-full items-center justify-center rounded-lg bg-secondary-light dark:bg-secondary-dark p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded px-2 has-[:checked]:bg-background-light has-[:checked]:dark:bg-background-dark has-[:checked]:shadow-sm has-[:checked]:text-text-primary-light has-[:checked]:dark:text-text-primary-dark text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal">
+<span class="truncate">Monthly</span>
+<input class="invisible w-0" name="billing-cycle" type="radio" value="Monthly"/>
+</label>
+<label class="relative flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded px-2 has-[:checked]:bg-background-light has-[:checked]:dark:bg-background-dark has-[:checked]:shadow-sm has-[:checked]:text-text-primary-light has-[:checked]:dark:text-text-primary-dark text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal">
+<span class="truncate">Annually</span>
+<span class="absolute -top-2 -right-2 text-xs font-semibold bg-primary/20 text-primary px-2 py-0.5 rounded-full">Save 20%</span>
+<input checked="" class="invisible w-0" name="billing-cycle" type="radio" value="Annually"/>
+</label>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 px-4 py-3 w-full">
+<div class="flex flex-1 flex-col gap-6 rounded-xl border border-solid border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6">
+<div class="flex flex-col gap-2">
+<h3 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight">Starter</h3>
+<p class="flex items-baseline gap-1 text-text-primary-light dark:text-text-primary-dark">
+<span class="text-4xl font-black leading-tight tracking-[-0.033em]">$29</span>
+<span class="text-base font-medium text-text-secondary-light dark:text-text-secondary-dark">/month</span>
+</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">For individuals and small teams getting started with event AI.</p>
+</div>
+<button class="flex min-w-[84px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-secondary-light dark:bg-secondary-dark text-text-primary-light dark:text-text-primary-dark text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Get Started</span>
+</button>
+<div class="flex flex-col gap-3">
+<div class="flex gap-3 text-sm font-normal leading-normal text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined text-primary text-base">check</span>Core AI Features
+                                </div>
+<div class="flex gap-3 text-sm font-normal leading-normal text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined text-primary text-base">check</span>Automated Guest Communication
+                                </div>
+<div class="flex gap-3 text-sm font-normal leading-normal text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined text-primary text-base">check</span>Limited Real-time Analytics
+                                </div>
+<div class="flex gap-3 text-sm font-normal leading-normal text-text-secondary-light dark:text-text-secondary-dark">
+<span class="material-symbols-outlined text-base">remove</span>Advanced AI Scheduling
+                                </div>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-6 rounded-xl border-2 border-solid border-primary bg-card-light dark:bg-card-dark p-6 relative">
+<div class="absolute -top-3.5 left-1/2 -translate-x-1/2">
+<p class="text-white text-xs font-medium leading-normal tracking-[0.015em] rounded-full bg-primary px-3 py-1 text-center">Most Popular</p>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight">Pro</h3>
+<p class="flex items-baseline gap-1 text-text-primary-light dark:text-text-primary-dark">
+<span class="text-4xl font-black leading-tight tracking-[-0.033em]">$79</span>
+<span class="text-base font-medium text-text-secondary-light dark:text-text-secondary-dark">/month, billed annually</span>
+</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">For professional organizers who need more power and automation.</p>
+</div>
+<button class="flex min-w-[84px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Start Your Free Trial</span>
+</button>
+<div class="flex flex-col gap-3">
+<div class="flex gap-3 text-sm font-normal leading-normal text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined text-primary text-base">check</span>AI-Powered Scheduling
+                                </div>
+<div class="flex gap-3 text-sm font-normal leading-normal text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined text-primary text-base">check</span>Automated Guest Communication
+                                </div>
+<div class="flex gap-3 text-sm font-normal leading-normal text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined text-primary text-base">check</span>Advanced Real-time Analytics
+                                </div>
+<div class="flex gap-3 text-sm font-normal leading-normal text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined text-primary text-base">check</span>Custom Branding
+                                </div>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-6 rounded-xl border border-solid border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6">
+<div class="flex flex-col gap-2">
+<h3 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight">Enterprise</h3>
+<span class="text-text-primary-light dark:text-text-primary-dark text-4xl font-black leading-tight tracking-[-0.033em]">Custom</span>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">For large organizations with complex needs and custom integrations.</p>
+</div>
+<button class="flex min-w-[84px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-secondary-light dark:bg-secondary-dark text-text-primary-light dark:text-text-primary-dark text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Contact Sales</span>
+</button>
+<div class="flex flex-col gap-3">
+<div class="flex gap-3 text-sm font-normal leading-normal text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined text-primary text-base">check</span>Everything in Pro, plus:
+                                </div>
+<div class="flex gap-3 text-sm font-normal leading-normal text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined text-primary text-base">check</span>Dedicated AI Models
+                                </div>
+<div class="flex gap-3 text-sm font-normal leading-normal text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined text-primary text-base">check</span>Dedicated Support &amp; Onboarding
+                                </div>
+<div class="flex gap-3 text-sm font-normal leading-normal text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined text-primary text-base">check</span>Custom Integrations
+                                </div>
+</div>
+</div>
+</div>
+<div class="w-full mt-16 sm:mt-24">
+<div class="flex flex-col items-center gap-4 text-center">
+<h2 class="text-text-primary-light dark:text-text-primary-dark text-3xl font-bold leading-tight tracking-[-0.015em]">Frequently Asked Questions</h2>
+<p class="text-text-secondary-light dark:text-text-secondary-dark max-w-2xl">Can't find the answer you're looking for? Reach out to our customer support team.</p>
+</div>
+<div class="max-w-3xl mx-auto mt-8 grid divide-y divide-border-light dark:divide-border-dark">
+<details class="group py-4" open="">
+<summary class="flex cursor-pointer list-none items-center justify-between font-medium text-text-primary-light dark:text-text-primary-dark">
+<span>What are the billing cycles?</span>
+<span class="transition group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<p class="group-open:animate-fadeIn mt-3 text-text-secondary-light dark:text-text-secondary-dark">We offer both monthly and annual billing cycles. You can save up to 20% by choosing an annual plan. You can switch between cycles at any time.</p>
+</details>
+<details class="group py-4">
+<summary class="flex cursor-pointer list-none items-center justify-between font-medium text-text-primary-light dark:text-text-primary-dark">
+<span>Can I change my plan later?</span>
+<span class="transition group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<p class="group-open:animate-fadeIn mt-3 text-text-secondary-light dark:text-text-secondary-dark">Yes, you can upgrade, downgrade, or cancel your plan at any time from your account dashboard. Changes will be prorated for the current billing cycle.</p>
+</details>
+<details class="group py-4">
+<summary class="flex cursor-pointer list-none items-center justify-between font-medium text-text-primary-light dark:text-text-primary-dark">
+<span>Is there a free trial?</span>
+<span class="transition group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<p class="group-open:animate-fadeIn mt-3 text-text-secondary-light dark:text-text-secondary-dark">Our Pro plan comes with a 14-day free trial. No credit card is required to start. You'll get full access to all Pro features during the trial period.</p>
+</details>
+<details class="group py-4">
+<summary class="flex cursor-pointer list-none items-center justify-between font-medium text-text-primary-light dark:text-text-primary-dark">
+<span>What kind of support is included?</span>
+<span class="transition group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<p class="group-open:animate-fadeIn mt-3 text-text-secondary-light dark:text-text-secondary-dark">All plans include email support. The Pro plan includes priority email support, and the Enterprise plan comes with a dedicated account manager and onboarding specialist.</p>
+</details>
+</div>
+</div>
+</main>
+<footer class="mt-16 sm:mt-24 border-t border-border-light dark:border-border-dark pt-8 pb-4">
+<div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">© 2024 EventFlow AI. All rights reserved.</p>
+<div class="flex items-center gap-4">
+<a class="text-sm text-text-secondary-light dark:text-text-secondary-dark hover:text-primary" href="#">Terms</a>
+<a class="text-sm text-text-secondary-light dark:text-text-secondary-dark hover:text-primary" href="#">Privacy</a>
+<a class="text-sm text-text-secondary-light dark:text-text-secondary-dark hover:text-primary" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>

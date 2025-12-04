@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EventFlow AI - Interactive Landing Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#00f0ff",
+            "background-light": "#ffffff",
+            "background-dark": "#0b0c1b",
+          },
+          fontFamily: {
+            display: ["Space Grotesk", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "0.75rem",
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-300 antialiased">
+<div class="relative min-h-screen overflow-x-hidden">
+<div class="absolute inset-0 z-0 opacity-20 dark:opacity-100" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD97wU01LBxOAfUfR9XxWjuRLWGCLHBWDLELvtVPY5Kd7XqF-QV4y0S-ogPdRbif6Ge_g7yoHac8wkl9M1-iIwh5HCLCwF5BGD3p-KxMSp-8ltAYmA3l83UCgn0ZiqKhe6xdj5se54TbZYxtFdgL5uGZAHLQFbBjtDbwvFJU-mKyfkASUu4pkIh-7LK_TgotbogDC_oGsjaEeoQ932GEMvjgVW-4rZ1Qyhabu7H9STzvXjbUzYyf2e-Wb0SpUnGzjRY7oxQ0nVvOg'); background-size: 50px 50px;"></div>
+<div class="absolute inset-0 z-0 bg-gradient-to-br from-purple-900/10 via-transparent to-blue-900/10 dark:from-purple-900/30 dark:via-transparent dark:to-blue-900/30"></div>
+<div class="relative z-10">
+<header class="py-6 px-4 sm:px-6 lg:px-8">
+<div class="container mx-auto flex justify-between items-center">
+<div class="flex items-center gap-3">
+<div class="bg-gradient-to-br from-blue-400 to-purple-500 w-10 h-10 rounded-lg flex items-center justify-center">
+<span class="text-white text-xl font-bold">E</span>
+</div>
+<span class="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-500">EventFlow AI</span>
+</div>
+<nav class="hidden md:flex items-center gap-8 text-gray-600 dark:text-gray-400">
+<a class="hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Features</a>
+<a class="hover:text-gray-900 dark:hover:text-white transition-colors" href="#">How It Works</a>
+<a class="hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Pricing</a>
+<a class="hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Contact</a>
+</nav>
+<div class="hidden md:flex items-center gap-4">
+<a class="font-medium text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Sign In</a>
+<a class="bg-primary text-black font-bold py-2 px-5 rounded-lg shadow-lg shadow-cyan-500/30 hover:bg-opacity-90 transition-all transform hover:scale-105" href="#">Get Started</a>
+</div>
+<button class="md:hidden p-2 text-gray-700 dark:text-gray-300">
+<span class="material-icons-outlined">menu</span>
+</button>
+</div>
+</header>
+<main>
+<section class="py-20 md:py-32 text-center">
+<div class="container mx-auto px-4">
+<h1 class="text-5xl md:text-7xl font-bold text-gray-900 dark:text-white leading-tight">
+              EventFlow
+              <span class="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-600">Reimagined</span>
+</h1>
+<p class="mt-6 max-w-2xl mx-auto text-lg text-gray-600 dark:text-gray-400">
+              Harness the power of AI to create, manage, and optimize your events. From planning to execution, we've got you covered.
+            </p>
+<div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+<a class="w-full sm:w-auto flex items-center justify-center gap-2 bg-primary text-black font-bold py-3 px-6 rounded-lg shadow-lg shadow-cyan-500/30 hover:bg-opacity-90 transition-all transform hover:scale-105" href="#">
+                Get Started
+                <span class="material-icons-outlined">arrow_forward</span>
+</a>
+<a class="w-full sm:w-auto flex items-center justify-center gap-2 text-gray-700 dark:text-gray-300 font-medium py-3 px-6 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors" href="#">
+                Watch Demo
+                <span class="material-icons-outlined text-sm">trending_flat</span>
+</a>
+</div>
+<div class="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
+<div>
+<p class="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-500">10K+</p>
+<p class="mt-1 text-gray-500 dark:text-gray-400">Events Created</p>
+</div>
+<div>
+<p class="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-500">50K+</p>
+<p class="mt-1 text-gray-500 dark:text-gray-400">Active Users</p>
+</div>
+<div>
+<p class="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-500">99.9%</p>
+<p class="mt-1 text-gray-500 dark:text-gray-400">Uptime</p>
+</div>
+<div>
+<p class="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-500">24/7</p>
+<p class="mt-1 text-gray-500 dark:text-gray-400">AI Support</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 md:py-24">
+<div class="container mx-auto px-4">
+<div class="text-center max-w-2xl mx-auto">
+<h2 class="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white">
+                Powerful <span class="text-primary">Features</span>
+</h2>
+<p class="mt-4 text-lg text-gray-600 dark:text-gray-400">
+                Everything you need to create unforgettable events, powered by cutting-edge AI technology.
+              </p>
+</div>
+<div class="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white/50 dark:bg-gray-900/50 backdrop-blur-sm border border-gray-200 dark:border-gray-800 p-8 rounded-2xl hover:border-primary/50 dark:hover:border-primary/50 transition-all transform hover:-translate-y-1">
+<div class="w-12 h-12 rounded-lg bg-blue-500/10 dark:bg-blue-500/20 flex items-center justify-center text-blue-500">
+<span class="material-icons-outlined">smart_toy</span>
+</div>
+<h3 class="mt-5 text-xl font-bold text-gray-900 dark:text-white">AI Event Assistant</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-400">Smart recommendations and automated planning powered by advanced AI algorithms.</p>
+</div>
+<div class="bg-white/50 dark:bg-gray-900/50 backdrop-blur-sm border border-gray-200 dark:border-gray-800 p-8 rounded-2xl hover:border-primary/50 dark:hover:border-primary/50 transition-all transform hover:-translate-y-1">
+<div class="w-12 h-12 rounded-lg bg-red-500/10 dark:bg-red-500/20 flex items-center justify-center text-red-500">
+<span class="material-icons-outlined">calendar_month</span>
+</div>
+<h3 class="mt-5 text-xl font-bold text-gray-900 dark:text-white">Smart Scheduling</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-400">Intelligent calendar management that adapts to your preferences and availability.</p>
+</div>
+<div class="bg-white/50 dark:bg-gray-900/50 backdrop-blur-sm border border-gray-200 dark:border-gray-800 p-8 rounded-2xl hover:border-primary/50 dark:hover:border-primary/50 transition-all transform hover:-translate-y-1">
+<div class="w-12 h-12 rounded-lg bg-purple-500/10 dark:bg-purple-500/20 flex items-center justify-center text-purple-500">
+<span class="material-icons-outlined">groups</span>
+</div>
+<h3 class="mt-5 text-xl font-bold text-gray-900 dark:text-white">Attendee Management</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-400">Seamless registration, check-ins, and engagement tracking all in one place.</p>
+</div>
+<div class="bg-white/50 dark:bg-gray-900/50 backdrop-blur-sm border border-gray-200 dark:border-gray-800 p-8 rounded-2xl hover:border-primary/50 dark:hover:border-primary/50 transition-all transform hover:-translate-y-1">
+<div class="w-12 h-12 rounded-lg bg-cyan-500/10 dark:bg-cyan-500/20 flex items-center justify-center text-cyan-500">
+<span class="material-icons-outlined">bar_chart</span>
+</div>
+<h3 class="mt-5 text-xl font-bold text-gray-900 dark:text-white">Analytics Dashboard</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-400">Real-time insights and detailed reports to measure your event's success.</p>
+</div>
+<div class="bg-white/50 dark:bg-gray-900/50 backdrop-blur-sm border border-gray-200 dark:border-gray-800 p-8 rounded-2xl hover:border-primary/50 dark:hover:border-primary/50 transition-all transform hover:-translate-y-1">
+<div class="w-12 h-12 rounded-lg bg-orange-500/10 dark:bg-orange-500/20 flex items-center justify-center text-orange-500">
+<span class="material-icons-outlined">bolt</span>
+</div>
+<h3 class="mt-5 text-xl font-bold text-gray-900 dark:text-white">Instant Automation</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-400">Automate repetitive tasks and focus on what matters most - your event.</p>
+</div>
+<div class="bg-white/50 dark:bg-gray-900/50 backdrop-blur-sm border border-gray-200 dark:border-gray-800 p-8 rounded-2xl hover:border-primary/50 dark:hover:border-primary/50 transition-all transform hover:-translate-y-1">
+<div class="w-12 h-12 rounded-lg bg-green-500/10 dark:bg-green-500/20 flex items-center justify-center text-green-500">
+<span class="material-icons-outlined">shield</span>
+</div>
+<h3 class="mt-5 text-xl font-bold text-gray-900 dark:text-white">Enterprise Security</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-400">Bank-level security and compliance to keep your data safe and secure.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 md:py-32">
+<div class="container mx-auto px-4">
+<div class="relative bg-white/30 dark:bg-gray-900/50 backdrop-blur-xl border border-gray-200 dark:border-gray-800 rounded-3xl p-8 md:p-16 text-center overflow-hidden">
+<div class="absolute -top-20 -left-20 w-64 h-64 bg-cyan-400/20 rounded-full filter blur-3xl opacity-50"></div>
+<div class="absolute -bottom-20 -right-20 w-64 h-64 bg-purple-500/20 rounded-full filter blur-3xl opacity-50"></div>
+<div class="relative z-10">
+<div class="inline-flex items-center gap-2 border border-primary/20 text-primary bg-primary/10 px-4 py-1 rounded-full text-sm">
+<span class="material-icons-outlined text-base">spark</span>
+                  Start Your Journey
+                </div>
+<h2 class="mt-6 text-4xl md:text-5xl font-bold text-gray-900 dark:text-white">Ready to Transform<br/>Your <span class="text-primary">Events</span>?</h2>
+<p class="mt-4 max-w-xl mx-auto text-lg text-gray-600 dark:text-gray-400">Join thousands of event organizers who trust EventFlow AI to create memorable experiences.</p>
+<form class="mt-10 max-w-lg mx-auto flex flex-col sm:flex-row gap-4">
+<input class="w-full flex-grow bg-white/50 dark:bg-gray-800/50 border border-gray-300 dark:border-gray-700 rounded-lg px-4 py-3 placeholder-gray-500 dark:placeholder-gray-400 text-gray-900 dark:text-white focus:ring-primary focus:border-primary transition" placeholder="Enter your email" type="email"/>
+<button class="flex items-center justify-center gap-2 bg-primary text-black font-bold py-3 px-6 rounded-lg shadow-lg shadow-cyan-500/30 hover:bg-opacity-90 transition-all transform hover:scale-105" type="submit">
+                    Get Started
+                    <span class="material-icons-outlined">arrow_forward</span>
+</button>
+</form>
+<p class="mt-4 text-sm text-gray-500 dark:text-gray-400">No credit card required. Start your free trial today.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="py-8 px-4 sm:px-6 lg:px-8 border-t border-gray-200 dark:border-gray-800">
+<div class="container mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-gray-500 dark:text-gray-400 text-sm">© 2024 EventFlow AI. All rights reserved.</p>
+<div class="flex items-center gap-6 text-sm text-gray-600 dark:text-gray-400">
+<a class="hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Privacy</a>
+<a class="hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Terms</a>
+<a class="hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+
+</body></html>
